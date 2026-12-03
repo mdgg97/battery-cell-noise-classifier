@@ -8,8 +8,8 @@
  * Embedded rules: C99, no dynamic memory, no floating point,
  * fixed-size buffers, every API function is NULL-safe.
  */
-#ifndef CELL_NOISE_H
-#define CELL_NOISE_H
+#ifndef CELL_NOISE_SIMPLE_H
+#define CELL_NOISE_SIMPLE_H
 
 #include <stdint.h>
 
@@ -57,4 +57,4 @@ cn_class_t  cn_evaluate(const cn_state_t *s, cn_stats_t *out); /* out may be NUL
 const char *cn_class_name(cn_class_t c);
 uint32_t    cn_isqrt32(uint32_t x);
 
-#endif /* CELL_NOISE_H */
+#endif /* CELL_NOISE_SIMPLE_H */
