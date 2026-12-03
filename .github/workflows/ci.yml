@@ -49,6 +49,20 @@ jobs:
       - name: 64-bit divisions per window are constant (REQ-034)
         run: make divcount
 
+  simple:
+    name: Simple variant (unit + SIL)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit and SIL tests
+        working-directory: simple
+        run: make
+
   target:
     name: Cortex-M4 on QEMU
     runs-on: ubuntu-latest
